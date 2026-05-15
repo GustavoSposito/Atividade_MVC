@@ -1,0 +1,26 @@
+﻿@model List<Atividade_MVC.Models.MemeSupremo>
+
+<h1>Hall da Fama dos Memes</h1>
+<p>Total de Lendas: @ViewBag.Total</p>
+<a asp-action="Cadastro" class="btn btn-primary">Registrar Nova Lenda</a>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Lenda</th>
+            <th>Poder de Luta</th>
+            <th>Auge</th>
+            <th>Tier</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var m in Model) {
+            <tr>
+                <td>@m.Nome</td>
+                <td>@m.Poder.ToString("N2")</td>
+                <td>@m.DataAuge.ToShortDateString()</td>
+                <td>@m.Tier</td>
+            </tr>
+        }
+    </tbody>
+</table>

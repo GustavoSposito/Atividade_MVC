@@ -1,0 +1,9 @@
+C:\Users\39044278819\Desktop\Atividade_MVC\obj\Debug\net10.0\Atividade_MVC.csproj.AssemblyReference.cache
+C:\Users\39044278819\Desktop\Atividade_MVC\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\39044278819\Desktop\Atividade_MVC\obj\Debug\net10.0\Atividade_MVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\39044278819\Desktop\Atividade_MVC\obj\Debug\net10.0\Atividade_MVC.AssemblyInfoInputs.cache
+C:\Users\39044278819\Desktop\Atividade_MVC\obj\Debug\net10.0\Atividade_MVC.AssemblyInfo.cs
+C:\Users\39044278819\Desktop\Atividade_MVC\obj\Debug\net10.0\Atividade_MVC.csproj.CoreCompileInputs.cache
+C:\Users\39044278819\Desktop\Atividade_MVC\obj\Debug\net10.0\Atividade_MVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\39044278819\Desktop\Atividade_MVC\obj\Debug\net10.0\Atividade_MVC.RazorAssemblyInfo.cache
+C:\Users\39044278819\Desktop\Atividade_MVC\obj\Debug\net10.0\Atividade_MVC.RazorAssemblyInfo.cs
